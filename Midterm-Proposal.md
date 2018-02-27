@@ -1,1 +1,2 @@
-/Users/anthonycavieles/Documents/GitHub/Anthony.wiki/Sculpture code midterm.jpg
+Dominos
+This project will include 2 plants, one real, one fake. The fake plant will have long flex sensor attached to it, that will get data based on when someone touches the plant. Then the real plant will react to that data, for there will be LEDs hooked on to it. On the background between these two plants will be a monitor that has processing displayed on it. This work talks about what possible outcomes take place on how we interact with nature. Playing with ideas of beliefs on climate change and scientifical proof on the topic, I want to engage the viewer by interacting one fake plant, and see how it effects the other and its enviroment.
