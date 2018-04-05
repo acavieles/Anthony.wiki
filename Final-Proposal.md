@@ -3,3 +3,9 @@
 
 
 For this project, I’ll be investigating the relationship between our sense of emotional self and our unconscious automatic nervous system. Using a heart pulse sensor, I will be using that data to control the motion of 2 motors. These motors will pave out a composition on paper?/canvas? that will then be the structure for the new drawing. Where the relationship between the self and our automatic nervous will be shown, is where  the person whose heart rate is being analyzed will describe exactly what they are feeling at the present moment, and not ever really revealing to the person their own heart rate. This investigation will try to see the patterns between the heart rate and the emotional state the person is in. 
+
+
+Materials
+***
+
+
