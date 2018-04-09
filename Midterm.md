@@ -1,7 +1,6 @@
 **A Root of Time**
 ***
-A Root of Time is an interactive sculpture that explores the relationship between perception and action. How does our actions effect our environment? The sculpture utilizes found objects, such as a clock, an "artificial" plant, mirror and TV screen. Each of these familiar objects are purposely placed within a glass cube to evoke an emotional reaction from the participant. By pressing down on a leaf (action), the participant changes the environment within the cube. Colors and form 
-
+A Root of Time is an interactive sculpture that explores the relationship between perception and action. How does our actions effect our environment? How is those actions relative to the passage of time? The sculpture utilizes found objects, such as a clock, an "artificial" plant, mirror and TV screen. Each of these familiar objects are placed within a glass cube to evoke an emotional reaction from where the participant is perceiving the work. By pressing down on a leaf (action), the participant changes the environment within the cube(reaction). Colors and form alters as the participant applies more force on the leaf. The LEDS around the clock changes states depending on how much force is applied. A small amount of force creates a counterclockwise movement around the clock. Press down a bit more and the lights 
 
 
 
