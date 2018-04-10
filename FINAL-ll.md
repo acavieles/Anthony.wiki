@@ -7,4 +7,5 @@ For this final, I want to create an emotional relationship between the digital a
 ***
 Potential  starter Compositions
 
+<a href="http://ibb.co/eB4uxH"><img src="http://preview.ibb.co/kEi9Wc/glitch_nude.jpg" alt="glitch_nude" border="0"></a>
 <a href="http://ibb.co/dRXdrc"><img src="http://preview.ibb.co/f7q9xH/golden_section_designs.jpg" alt="golden_section_designs" border="0"></a>)
