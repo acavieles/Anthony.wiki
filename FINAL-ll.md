@@ -11,5 +11,44 @@ Potential  starter Compositions
 <a href="http://ibb.co/dRXdrc"><img src="http://preview.ibb.co/f7q9xH/golden_section_designs.jpg" alt="golden_section_designs" border="0"></a>)
 
 
+***
+Materials
+
+-24 x 36 paper
+
+-projector
+
+-computer
+
+-box/ made w/ wood? plastic? metal?
+
+-IR sensor
+
+***
+Known skills
+
+-Arduino set up w/ sensors
+
+-touchdesigner /particles? / glsl? /processing?
+
+-drawing
+
+
+
+***
+PLAN
+
+week1: choose a composition to work w/ on touch designer and set up Arduino IR sensor 
+
+week2: project composition and draw the physical narrative to the work
+
+week3: test out color palettes with according distance variables
+
+week4: set and demo work
+
+
+
+
+
 
 
