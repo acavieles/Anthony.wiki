@@ -36,6 +36,8 @@ Known skills
 ***
 Research
 
+https://www.youtube.com/watch?v=SeTwIL8R39c
+
 https://www.youtube.com/watch?v=n46umYA_4dM&t=34s
 
 https://www.youtube.com/watch?v=_eHnL4QyMPk
@@ -43,6 +45,9 @@ https://www.youtube.com/watch?v=_eHnL4QyMPk
 https://www.youtube.com/watch?v=Frm0xMWg5vM
 
 https://www.youtube.com/watch?v=n3BP6Qnye-s
+
+
+
 ***
 PLAN
 
@@ -53,7 +58,6 @@ week2: project composition and draw the physical narrative to the work
 week3: test out color palettes with according distance variables
 
 week4: set and demo work
-
 
 
 
