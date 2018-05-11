@@ -1,4 +1,4 @@
-"From A Distance" is a interactive wooden sculpture that depicts all points of time within a narrative.  What is it about distance that allows us to think outside the box? Are we able to see see things more clear when taking a step back at a problem? I wanted to depict many scenes of a story, that allow the viewer to make the connections between scenes.  The location of the viewer creates the story of the work. The sculpture contains 2D, 3D, and 4D elements that combines a few dimensions of understanding the truth of what is to be a conscious being. 
+"From A Distance" is a interactive 3D project mapped wooden sculpture that depicts all points of time within a narrative.   By depicting many scenes of a story, it allows the viewer to make the connections between scenes. The location and perseptive of the viewer guides the story. The sculpture uses an IR sensor to detect distance between the work and the viewer. The sculpture contains 2D, 3D, and 4D elements that combines these few dimensions to better  understand the truth of what is it to be a conscious being. 
 
 
 ***
