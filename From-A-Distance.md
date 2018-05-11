@@ -1,4 +1,4 @@
-"Woody Wood Chopper" is a interactive wooden sculpture that depicts all points of time within a narrative. 
+"From A Distance" is a interactive wooden sculpture that depicts all points of time within a narrative. This sculpture contains 2D, 3D, and 4D elements, to create 
 
 <a href="https://ibb.co/cM9pmJ"><img src="https://preview.ibb.co/kpgfty/away.jpg" alt="away" border="0"></a>
 
