@@ -1,6 +1,7 @@
 "From A Distance" is a interactive 3D project mapped wooden sculpture that depicts all points of time within a narrative.   By depicting many scenes of a story, it allows the viewer to make the connections between scenes. The location and perseptive of the viewer guides the story. The sculpture uses an IR sensor to detect distance between the work and the viewer. The sculpture contains 2D, 3D, and 4D elements that combines these few dimensions to better  understand the truth of what is it to be a conscious being. 
 
-***DEMO:https://www.youtube.com/watch?v=IMqu9NWjRxY&feature=youtu.be
+***
+DEMO:https://www.youtube.com/watch?v=IMqu9NWjRxY&feature=youtu.be
 
 ***
 NO VIEWER
